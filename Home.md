@@ -8,12 +8,6 @@ oh no poor robot has to get out of an \~evil lab~ and their battery keeps runnin
 
 what will they ever do?
 
-run around and pick up batteries on the way out, of course.
-
-also, if your battery runs out, you die.
-
-(there's more backstory but NO SPOILERS)
-
 ### Tech stack
 
 * C
