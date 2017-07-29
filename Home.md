@@ -1,5 +1,17 @@
 ## Brainstorming
 
+### General gameplay
+
+oh no poor robot has to get out of an \~evil lab~ and their battery keeps running out.
+
+what will they ever do?
+
+run around and pick up batteries on the way out, of course.
+
+also, if your battery runs out, you die.
+
+(there's more backstory but NO SPOILERS)
+
 ### Tech stack
 
 * C
@@ -35,16 +47,16 @@
 #### Implementation details
 
 * Objects
-  - Attribute: reflectance. How reflective it is.
-    - For future flexibility, I'm going to make it have multiple levels of reflectiveness, but only care if `reflectiveness > 0` for Ludum Dare.
-  - Attribute: `can_move`. Whether or not it can be picked up.
-  - Attribute: `can_push`. Whether or not it can be pushed.
-  - Attribute: `can_carry`. Whether or not it can be carried.
+  - Attribute: `reflectance`, 0-100 (uint8_t). How reflective it is.
+    - For future flexibility, I'm going to make it have multiple levels of reflectance, but only care if `reflectance > 0` for Ludum Dare.
+  - Attribute: `can_move`, boolean. Whether or not it can be picked up.
+  - Attribute: `can_push`, boolean. Whether or not it can be pushed.
+  - Attribute: `can_carry`, boolean. Whether or not it can be carried.
     - Mutually exclusive with `can_interact`.
-  - Attribute: `can_interact`. Whether or not it can be interacted with.
+  - Attribute: `can_interact`, boolean. Whether or not it can be interacted with.
     - Mutually exclusive with `can_carry`.
 * Laser
-  - Attribute: powered. True or false.
+  - Attribute: `powered`, boolean. Whether or not it's on.
 * Tile-based
   - Two types: Blocks, Items.
   - No blocks smaller than a tile, at least for Ludum Dare.
