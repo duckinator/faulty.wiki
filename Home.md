@@ -62,8 +62,8 @@ also, if your battery runs out, you die.
 * Tile-based
   - Two types: Blocks, Items.
   - No blocks smaller than a tile, at least for Ludum Dare.
-  - All items can be picked up and carried. Items _may_ have other functions when you use them while facing and touching a certain block.
-* Needs ray tracing for determining if something is in a camera's line of sight.
+  - All items can be picked up and carried. Items _may_ have other functions when you interact with other objects while holding them.
+* Needs ray tracing for determining if something is in a camera's direct line of sight.
   - Will not handle reflections.
 * Needs ray tracing for determining if the laser points at the camera.
   - Can be vastly simplified, since we just need to check one path from the laser, through any reflections (at predetermined angles), until it hits an obstruction, then check if that obstruction is the camera.
