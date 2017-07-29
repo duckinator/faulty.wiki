@@ -1,5 +1,7 @@
 ## Brainstorming
 
+Brainstorming for my [Ludum Dare 39](https://ldjam.com/events/ludum-dare/39) entry.
+
 ### General gameplay
 
 oh no poor robot has to get out of an \~evil lab~ and their battery keeps running out.
