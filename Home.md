@@ -15,7 +15,7 @@
     - TBD: Are all batteries equivalent? Probably yes at least for Ludum Dare.
 * Movement
   - Grid based, North/South/East/West.
-  - Default keys: <kbd>W</kbd><kbd>S</kbd><kbd>A</kbd><kbd>D</kbd>.
+  - Default keys: <kbd>W</kbd><kbd>S</kbd><kbd>D</kbd><kbd>A</kbd>.
 * Pushing
   - You can push movable blocks by walking towards them when you are adjacent to them and facing them.
 * Interactions
