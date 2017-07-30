@@ -62,6 +62,11 @@ what will they ever do?
 * Needs ray tracing for determining if the laser points at the camera.
   - Can be vastly simplified, since we just need to check one path from the laser, through any reflections (at predetermined angles), until it hits an obstruction, then check if that obstruction is the camera.
 
+#### Map design
+
+* Tiles are 30x30px
+* Map is 800x600px &mdash; aka 26x20 tiles.
+
 ### Win conditions
 
 You win if you go through the final door before you run out of power.
