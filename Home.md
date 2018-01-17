@@ -11,8 +11,7 @@ what will they ever do?
 ### Tech stack
 
 * C
-* SDL
-* TBD: Audio framework.
+* SDL2
 
 ### Mechanics
 
