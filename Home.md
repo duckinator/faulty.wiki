@@ -1,6 +1,6 @@
 ## Brainstorming
 
-Brainstorming for my [Ludum Dare 39](https://ldjam.com/events/ludum-dare/39) entry.
+Brainstorming for ~my [Ludum Dare 39](https://ldjam.com/events/ludum-dare/39) entry~ something.
 
 ### General gameplay
 
@@ -15,19 +15,15 @@ what will they ever do?
 
 ### Mechanics
 
+(Note: All key bindings listed are _defaults_. It should be configurable.)
+
 * Power meter
   - Goes down continuously at a fixed rate.
   - Goes down by a fixed amount each time you go through a door.
-  - Goes up when you get a battery.
-    - TBD: Are all batteries equivalent? Probably yes at least for Ludum Dare.
-* Movement
-  - Grid based, North/South/East/West.
-  - Default keys: <kbd>W</kbd><kbd>S</kbd><kbd>D</kbd><kbd>A</kbd>.
-* Pushing
-  - You can push movable blocks by walking towards them when you are adjacent to them and facing them.
-* Interactions
-  - You can interact with objects by pressing a certain key.
-  - Default key: <kbd>E</kbd>.
+  - Goes up when you get a battery. (All batteries are a fixed percentage of power.)
+* Movement is a simple square grid (North/South/East/West). Defaults: <kbd>WSDA</kbd>.
+* Push a moveable block by walking towards it when you both adjacent to and facing it.
+* Interact with an object by pressing a certain key (default: <kbd>E</kbd>) while adjacent to and facing it.
   - Pick up/carry/put down.
     - If an object can be picked up, and your hands are empty, interacting with it will be picked up.
     - If you're holding an object, and pressing the interact key:
@@ -43,7 +39,7 @@ what will they ever do?
 
 * Objects
   - Attribute: `reflectance`, 0-100 (uint8_t). How reflective it is.
-    - For future flexibility, I'm going to make it have multiple levels of reflectance, but only care if `reflectance > 0` for Ludum Dare.
+    - Have multiple levels of reflectance for future flexibility, but use `reflectance > 0` for now for simplicity.
   - Attribute: `can_move`, boolean. Whether or not it can be picked up.
   - Attribute: `can_push`, boolean. Whether or not it can be pushed.
   - Attribute: `can_carry`, boolean. Whether or not it can be carried.
@@ -54,7 +50,7 @@ what will they ever do?
   - Attribute: `powered`, boolean. Whether or not it's on.
 * Tile-based
   - Two types: Blocks, Items.
-  - No blocks smaller than a tile, at least for Ludum Dare.
+  - No blocks smaller than a tile.
   - All items can be picked up and carried. Items _may_ have other functions when you interact with other objects while holding them.
 * Needs ray tracing for determining if something is in a camera's direct line of sight.
   - Will not handle reflections.
@@ -65,6 +61,7 @@ what will they ever do?
 
 * Tiles are 30x30px
 * Map is 800x600px &mdash; aka 26x20 tiles.
+* Should probably scale up to a larger screen but honestly I'm fucking lazy and I'd like this to eventually get finished lmao.
 
 ### Win conditions
 
@@ -76,5 +73,5 @@ Yay, you saved the robot!
 
 You lose if any of the following happens:
 
-* You are within a camera's line of sight (determined via raytracing).
+* You are within a camera's line of sight. (See [Mechanics](#Mechanics).)
 * You run out of power.
